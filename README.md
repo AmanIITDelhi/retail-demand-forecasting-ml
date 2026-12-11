@@ -60,6 +60,10 @@ Synthetic dataset containing 1,000 observations.
 
 R² Score: 95.58%
 
+### Model Comparison Graph
+
+![Model Performance Comparison](model_comparison.png)
+
 ## 🔍 Feature Importance
 
 Permutation importance analysis identified:
