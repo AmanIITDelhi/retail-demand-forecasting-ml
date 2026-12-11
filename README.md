@@ -64,6 +64,14 @@ R² Score: 95.58%
 
 ![Model Performance Comparison](model_comparison.png)
 
+
+### Feature Importance Analysis
+
+This visualization compares the impact of Price, Advertising, Promotion, and Season on demand prediction across three machine learning models.
+
+![Feature Importance Comparison](feature_importance.png)
+
+
 ## 🔍 Feature Importance
 
 Permutation importance analysis identified:
